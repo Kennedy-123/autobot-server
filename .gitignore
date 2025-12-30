@@ -1,0 +1,8 @@
+.env
+node_modules
+
+# Build output
+dist/
+
+# IDE folders
+.vscode/
